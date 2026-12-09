@@ -8,6 +8,7 @@ StackDeck is built by **TrueWear, LLC** (United States) and founded by **Luis Se
 
 - **[Terset](https://github.com/stackdeckhq/terset)** ([terset.dev](https://terset.dev)): A lossless data format that sends structured JSON records to LLMs in fewer tokens. Zero dependencies, JavaScript and Python.
 - **[StackDeck MCP Writes](https://github.com/stackdeckhq/mcp-writes)** ([stackdeck.dev/mcp-writes](https://stackdeck.dev/mcp-writes)): Idempotency keys, SHA-256 input checks, atomic in-flight locks, dry-run previews, and replayable write receipts for Model Context Protocol (MCP) servers.
+- **[Agent Outage Guard](https://github.com/stackdeckhq/agent-outage-guard)** ([stackdeck.dev/builders](https://stackdeck.dev/builders#outage-guard)): A zero-dependency Python hook for Claude Code, Codex, and Antigravity. When a push, install, or deploy fails, it checks the provider's status page so the agent stops retrying during an outage.
 
 ## Links
 
