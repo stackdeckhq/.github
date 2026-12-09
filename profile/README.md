@@ -16,5 +16,9 @@ StackDeck is built by **TrueWear, LLC** (United States) and founded by **Luis Se
 
 - Website and waitlist: [stackdeck.dev](https://stackdeck.dev)
 - LinkedIn: [StackDeck on LinkedIn](https://www.linkedin.com/company/stackdeckhq/)
+- X: [@StackDeckDev](https://x.com/stackdeckdev)
+- Bluesky: [@stackdeck.dev](https://bsky.app/profile/stackdeck.dev)
+- Instagram: [@stackdeck.dev](https://www.instagram.com/stackdeck.dev/)
+- YouTube: [@stackdeckdev](https://www.youtube.com/@stackdeckdev)
 - Support: [support@stackdeck.dev](mailto:support@stackdeck.dev)
 - Security: [security@stackdeck.dev](mailto:security@stackdeck.dev)
