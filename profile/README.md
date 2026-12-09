@@ -1,6 +1,8 @@
 # StackDeck
 
-Software for running a business, plus open-source tools for AI agents and MCP servers.
+You run the business. StackDeck runs the tools.
+
+Your website, booking, forms, email, client records, and fifteen more tools in one account, one workspace, and one price. Opening January 2027. We also publish open-source tools for AI agents and MCP servers.
 
 StackDeck is built by **TrueWear, LLC** (United States) and founded by **Luis Serrano**.
 
@@ -12,7 +14,7 @@ StackDeck is built by **TrueWear, LLC** (United States) and founded by **Luis Se
 
 ## Links
 
-- Website: [stackdeck.dev](https://stackdeck.dev)
-- LinkedIn: [StackDeck on LinkedIn](https://www.linkedin.com/company/stackdeck-dev/)
+- Website and waitlist: [stackdeck.dev](https://stackdeck.dev)
+- LinkedIn: [StackDeck on LinkedIn](https://www.linkedin.com/company/stackdeckhq/)
 - Support: [support@stackdeck.dev](mailto:support@stackdeck.dev)
 - Security: [security@stackdeck.dev](mailto:security@stackdeck.dev)
